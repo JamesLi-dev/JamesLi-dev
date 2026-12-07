@@ -92,37 +92,37 @@ Built with **Swift** · Requires **macOS 15 or later**
 <!--START_SECTION:waka-->
 
 ```text
-Languages: 2026-11-04 - 2026-12-04
+Languages: 2026-11-06 - 2026-12-06
 
-TypeScript    63 hrs 28 mins  ███████████████▓░░░░░░░░░   62.72 %
-Vue           13 hrs 10 mins  ███▒░░░░░░░░░░░░░░░░░░░░░   13.02 %
-Markdown      6 hrs 36 mins   █▓░░░░░░░░░░░░░░░░░░░░░░░   06.53 %
-Swift         5 hrs 34 mins   █▒░░░░░░░░░░░░░░░░░░░░░░░   05.50 %
-JSON          3 hrs 40 mins   █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 %
+TypeScript    60 hrs 34 mins  ████████████████░░░░░░░░░   63.81 %
+Vue           12 hrs 29 mins  ███▒░░░░░░░░░░░░░░░░░░░░░   13.15 %
+Markdown      6 hrs 25 mins   █▓░░░░░░░░░░░░░░░░░░░░░░░   06.76 %
+JSON          3 hrs 40 mins   █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 %
+Swift         3 hrs 14 mins   █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 %
 ```
 
 ```text
-Editors: 2026-11-04 - 2026-12-04
+Editors: 2026-11-06 - 2026-12-06
 
-VS Code               83 hrs 18 mins  ████████████████████▓░░░░   82.33 %
-Codex Vscode          15 hrs          ███▓░░░░░░░░░░░░░░░░░░░░░   14.83 %
-OMP                   2 hrs 26 mins   ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.42 %
-Antigravity Desktop   25 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 %
+VS Code               78 hrs 27 mins  ████████████████████▓░░░░   82.64 %
+Codex Vscode          13 hrs 36 mins  ███▓░░░░░░░░░░░░░░░░░░░░░   14.33 %
+OMP                   2 hrs 26 mins   ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.58 %
+Antigravity Desktop   25 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 %
 ```
 
 ```text
-Activities: 2026-11-04 - 2026-12-04
+Activities: 2026-11-06 - 2026-12-06
 
-AI Coding      50 hrs 42 mins  ████████████▓░░░░░░░░░░░░   50.11 %
-Coding         48 hrs 32 mins  ████████████░░░░░░░░░░░░░   47.97 %
-Writing Docs   1 hr 55 mins    ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.90 %
+AI Coding      47 hrs 23 mins  ████████████▒░░░░░░░░░░░░   49.92 %
+Coding         45 hrs 36 mins  ████████████░░░░░░░░░░░░░   48.04 %
+Writing Docs   1 hr 55 mins    ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.03 %
 Building       1 min           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 %
 ```
 
 ```text
-Operating Systems: 2026-11-04 - 2026-12-04
+Operating Systems: 2026-11-06 - 2026-12-06
 
-Mac   101 hrs 11 mins █████████████████████████   100.00 %
+Mac   94 hrs 56 mins  █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
