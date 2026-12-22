@@ -92,39 +92,40 @@ Built with **Swift** · Requires **macOS 15 or later**
 <!--START_SECTION:waka-->
 
 ```text
-Languages: 2026-11-20 - 2026-12-20
+Languages: 2026-11-21 - 2026-12-21
 
-TypeScript    77 hrs 45 mins  ███████████████████▒░░░░░   76.85 %
-Markdown      8 hrs 30 mins   ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 %
-Vue           5 hrs 39 mins   █▒░░░░░░░░░░░░░░░░░░░░░░░   05.59 %
-JSON          4 hrs 40 mins   █░░░░░░░░░░░░░░░░░░░░░░░░   04.63 %
-Git Config    25 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 %
+TypeScript    80 hrs 7 mins   ███████████████████░░░░░░   76.09 %
+Markdown      9 hrs 17 mins   ██▒░░░░░░░░░░░░░░░░░░░░░░   08.83 %
+Vue           5 hrs 39 mins   █▒░░░░░░░░░░░░░░░░░░░░░░░   05.38 %
+JSON          4 hrs 48 mins   █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 %
+Bash          53 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.84 %
 ```
 
 ```text
-Editors: 2026-11-20 - 2026-12-20
+Editors: 2026-11-21 - 2026-12-21
 
-VS Code               87 hrs 10 mins  █████████████████████▓░░░   86.14 %
-Codex Vscode          12 hrs 20 mins  ███░░░░░░░░░░░░░░░░░░░░░░   12.19 %
-Claude Code           34 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 %
-OMP                   30 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 %
-Rscode                26 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 %
-Antigravity Desktop   10 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 %
+VS Code               91 hrs 17 mins  █████████████████████▓░░░   86.69 %
+Codex Vscode          12 hrs 20 mins  ███░░░░░░░░░░░░░░░░░░░░░░   11.71 %
+Claude Code           34 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 %
+OMP                   30 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 %
+Rscode                26 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 %
+Antigravity Desktop   10 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 %
 ```
 
 ```text
-Activities: 2026-11-20 - 2026-12-20
+Activities: 2026-11-21 - 2026-12-21
 
-Coding         55 hrs 22 mins  █████████████▓░░░░░░░░░░░   54.72 %
-AI Coding      41 hrs 6 mins   ██████████░░░░░░░░░░░░░░░   40.63 %
-Writing Docs   4 hrs 42 mins   █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 %
-Building       0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Coding          58 hrs 35 mins  ██████████████░░░░░░░░░░░   55.64 %
+AI Coding       41 hrs 6 mins   █████████▓░░░░░░░░░░░░░░░   39.04 %
+Writing Docs    5 hrs 28 mins   █▒░░░░░░░░░░░░░░░░░░░░░░░   05.21 %
+Writing Tests   6 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 %
+Building        0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 ```
 
 ```text
-Operating Systems: 2026-11-20 - 2026-12-20
+Operating Systems: 2026-11-21 - 2026-12-21
 
-Mac   101 hrs 11 mins █████████████████████████   100.00 %
+Mac   105 hrs 18 mins █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
